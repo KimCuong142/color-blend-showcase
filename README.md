@@ -1,6 +1,7 @@
 <div align="center">
 
-<!-- Replace with the game icon (512x512 PNG) -->
+<img src="media/feature-graphic.png" alt="Color Blend: Mix & Match banner" width="100%" />
+
 <img src="media/icon.png" alt="Color Blend icon" width="128" />
 
 # Color Blend: Mix & Match
@@ -25,17 +26,29 @@ Drop paints, stir them with a palette knife, and match the target color as close
 
 ## Demo
 
-<!-- Drop your media files into the media/ folder and keep these names, or edit the paths. -->
+### Planet Wheel (home)
+Swipe between floating kingdom islands, then tap **PLAY**.
 
+<img src="media/screenshot-home.png" alt="Planet Wheel home screen" width="100%" />
+
+### Mixing board
+Three bright drops, one curved swipe of the palette knife: the paint smears and blends in real time
+with a thick, glossy 3D look.
+
+<img src="media/screenshot-board.png" alt="Mixing board with yellow, magenta and teal paint smeared by the knife" width="100%" />
+
+### Shop
+Cosmetic trays, tools and jar skins bought with coins earned in play.
+
+<img src="media/screenshot-shop.png" alt="Shop with mixing trays" width="100%" />
+
+<!-- GIF slots: add media/gameplay.gif and media/versus.gif, then uncomment.
 <p align="center">
-  <img src="media/gameplay.gif" alt="Gameplay: adding paint and stirring" width="300" />
+  <img src="media/gameplay.gif" alt="Gameplay: adding paint and stirring" width="400" />
   &nbsp;&nbsp;
-  <img src="media/versus.gif" alt="Two-player match on the same Wi-Fi" width="300" />
+  <img src="media/versus.gif" alt="Two-player match on the same Wi-Fi" width="400" />
 </p>
-
-| Planet Wheel (home) | Mixing board | Result card | Shop |
-|:---:|:---:|:---:|:---:|
-| ![Home](media/screenshot-home.png) | ![Board](media/screenshot-board.png) | ![Result](media/screenshot-result.png) | ![Shop](media/screenshot-shop.png) |
+-->
 
 > 🎬 Full gameplay video: **[YouTube link — add here](#)**
 
